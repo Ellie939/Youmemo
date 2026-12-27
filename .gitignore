@@ -1,0 +1,16 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcarchive
+*.ipa
+*.zip
+*.m4a
+*.xcconfig.local
+umemorii-v1.json
+/outputs/
+/本機備份-勿發布/
+/期末簡報/
+/*草稿.md
+/期末報告講稿.md
